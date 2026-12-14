@@ -2,8 +2,8 @@
 <style xmlns="http://purl.org/net/xbiblio/csl" class="note" version="1.0" and="symbol" et-al-min="3"
   et-al-use-first="1" default-locale="pt-BR" demote-non-dropping-particle="never">
   <info>
-    <title xml:lang="pt-BR">Editora UFTM (Notas)</title>
-    <title-short xml:lang="pt-BR">Ed.UFTM (Notas)</title-short>
+    <title xml:lang="pt-BR">Editora UFTM (Notas, Português - Brasil)</title>
+    <title-short xml:lang="pt-BR">Ed.UFTM</title-short>
     <id>http://www.zotero.org/styles/editora-uftm</id>
     <link href="http://www.zotero.org/styles/editora-uftm" rel="self" />
     <link href="https://editora.uftm.edu.br/index.php/new/catalog/book/37" rel="documentation"
@@ -12,10 +12,9 @@
     <author>
       <name>Rafael Dias Campos</name>
       <email>valedourucuia@gmail.com</email>
-      <uri>https://editora.uftm.edu.br</uri>
+      <uri>https://orcid.org/0000-0001-7750-0757</uri>
     </author>
     <category citation-format="note" />
-    <category field="generic-base" />
     <category field="anthropology" />
     <category field="astronomy" />
     <category field="biology" />

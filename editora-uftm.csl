@@ -204,9 +204,9 @@
             </group>
           </if>
           <else>
-            <date form="text" variable="issued">
-              <date-part name="day" suffix=" " />
-              <date-part name="month" form="short" suffix=" " />
+            <date variable="issued" delimiter=" ">
+              <date-part name="day" />
+              <date-part name="month" form="short" />
               <date-part name="year" />
             </date>
           </else>
@@ -327,14 +327,7 @@
         <else-if type="chapter entry entry-dictionary entry-encyclopedia paper-conference" match="any">
           <group delimiter=". ">
             <names variable="author">
-              <choose>
-                <if has-given-name="false">
-                  <name />
-                </if>
-                <else>
-                  <name name-as-sort-order="all" />
-                </else>
-              </choose>
+              <name name-as-sort-order="all" />
               <et-al font-style="italic" />
             </names>
             <text variable="title" />
@@ -462,14 +455,7 @@
         <else-if type="dataset">
           <group delimiter=". ">
             <names variable="author">
-              <choose>
-                <if has-given-name="false">
-                  <name />
-                </if>
-                <else>
-                  <name name-as-sort-order="all" />
-                </else>
-              </choose>
+              <name name-as-sort-order="all" />
               <et-al font-style="italic" />
             </names>
             <text variable="title" font-style="italic" />
@@ -626,14 +612,7 @@
         <else-if type="thesis">
           <group>
             <names variable="author">
-              <choose>
-                <if has-given-name="false">
-                  <name />
-                </if>
-                <else>
-                  <name name-as-sort-order="all" />
-                </else>
-              </choose>
+              <name name-as-sort-order="all" />
               <et-al font-style="italic" />
             </names>
             <group prefix=". ">
@@ -660,14 +639,7 @@
           <choose>
             <if variable="author">
               <names variable="author" suffix=". ">
-                <choose>
-                  <if has-given-name="false">
-                    <name />
-                  </if>
-                  <else>
-                    <name name-as-sort-order="all" />
-                  </else>
-                </choose>
+                <name name-as-sort-order="all" />
                 <et-al font-style="italic" />
               </names>
             </if>
@@ -761,14 +733,7 @@
           <group delimiter=". ">
             <group delimiter="; ">
               <names variable="author">
-                <choose>
-                  <if has-given-name="false">
-                    <name and="symbol" et-al-min="3" et-al-use-first="1" />
-                  </if>
-                  <else>
-                    <name and="symbol" et-al-min="3" et-al-use-first="1" name-as-sort-order="all" />
-                  </else>
-                </choose>
+                <name and="symbol" et-al-min="3" et-al-use-first="1" name-as-sort-order="all" />
                 <et-al font-style="italic" />
               </names>
               <group delimiter=" ">
@@ -793,14 +758,7 @@
           <group delimiter=". ">
             <group delimiter=". ">
               <names variable="author">
-                <choose>
-                  <if has-given-name="false">
-                    <name />
-                  </if>
-                  <else>
-                    <name name-as-sort-order="all" />
-                  </else>
-                </choose>
+                <name name-as-sort-order="all" />
                 <et-al font-style="italic" />
               </names>
               <text variable="title" font-style="italic" />

@@ -13,24 +13,17 @@ A note-based citation style designed for publications from UFTM Editora (Federal
 - **Author:** Rafael Dias Campos
 - **License:** CC BY-SA 3.0
 
-### Editora UFTM (In-text)
-
-Author-date citation style for UFTM Editora publications.
-
-- **Format:** In-text author-date citations
-- **Language:** Portuguese (Brazil)
-- **License:** CC BY-NC-SA 4.0
-
 ---
 
 ### Based on:
 
 ### FCSH-UNL History Department
 
-Historical reference style for FCSH-UNL (School of Social Sciences, New University of Lisbon) history department publications was the base of this CSL style.
+Historical reference style for FCSH-UNL (School of Social Sciences, New University of Lisbon) history department was the base of this CSL style.
 
 - **Format:** Note-based citations
 - **Language:** Portuguese
+- **Author:** Daniel Alves (alves.r.daniel@gmail.com)
 - **License:** CC BY-NC-SA 4.0
 
 ---
